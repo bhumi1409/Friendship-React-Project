@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="36" fill="#f8dce8"/>
+  <rect x="46" y="46" width="308" height="308" rx="28" fill="#cba6f4"/>
+  <circle cx="200" cy="200" r="104" fill="#fff3bb"/>
+  <path d="M170 138c28-18 60-18 88 0v74c-20-16-44-16-64 0v56h-24z" fill="#ff7aa2"/>
+  <circle cx="200" cy="200" r="18" fill="#7a4fb3"/>
+  <text x="200" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#6d3d97">Savera</text>
+</svg>

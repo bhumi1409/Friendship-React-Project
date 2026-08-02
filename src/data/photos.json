@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "src": "/assets/photos/photo5.jpg",
+    "title": "Golden Hour Twirls",
+    "caption": "Hands up, hearts light, best day energy on a random street corner."
+  },
+  {
+    "id": 2,
+    "src": "/assets/photos/photo6.jpg",
+    "title": "Fitting Room Chaos",
+    "caption": "Trying on a hundred outfits and somehow every one is a photoshoot."
+  },
+  {
+    "id": 3,
+    "src": "/assets/photos/photo1.jpg",
+    "title": "Mirror Selfie #572",
+    "caption": "We still haven't found 'the one' good mirror selfie. We keep trying anyway."
+  },
+  {
+    "id": 4,
+    "src": "/assets/photos/photo7.jpg",
+    "title": "Dressed Up, Showed Up",
+    "caption": "Matching energy, matching smiles, no occasion needed."
+  },
+  {
+    "id": 5,
+    "src": "/assets/photos/photo3.jpg",
+    "title": "Rain, Mist & Us",
+    "caption": "Soaked raincoats, foggy mountains, and the best kind of quiet."
+  },
+  {
+    "id": 6,
+    "src": "/assets/photos/photo8.jpg",
+    "title": "What Makes Me Happy",
+    "caption": "A mirror, bad lighting, and you. That's basically it."
+  },
+  {
+    "id": 7,
+    "src": "/assets/photos/photo4.jpg",
+    "title": "Every Occasion, Together",
+    "caption": "Dressed up and glowing, arm in arm like always."
+  },
+  {
+    "id": 8,
+    "src": "/assets/photos/photo2.jpg",
+    "title": "Laughing Over Nothing",
+    "caption": "Some random text on the phone that had us in tears laughing."
+  }
+]

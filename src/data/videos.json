@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "poster": "/assets/videos/video1-poster.jpg",
+    "src": "/assets/videos/video1.mp4",
+    "title": "That Moment on Video",
+    "caption": "Some memories are too good for just photos."
+  }
+]
